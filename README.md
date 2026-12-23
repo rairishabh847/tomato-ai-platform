@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tomato AI Platform — Hackathon Starter
 
 A runnable, extensible LLM gateway reference implementation for the Tomato challenge.
@@ -84,3 +85,7 @@ See `.env.example`. Never commit real API keys. Rotate keys if exposed.
 - Verify accurate provider token usage and INR pricing from current provider rate cards.
 - Complete JSON-schema validation/repair retry and durable async trace queue.
 - Deploy publicly, test evaluator hooks on the live URL, and record load-test results.
+=======
+# tomato-ai-platform
+LLM Gateway Platform for AI Teams
+>>>>>>> 84730809db3926e5891e12a8b2ee6f2959c0ad7a
